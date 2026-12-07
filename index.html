@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clarivo makes digital learning more accessible and comfortable.">
+    <title>Clarivo — Learning, made clearer.</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="topbar">
+    <a href="#" class="logo">
+        <span class="logo-mark">C</span>
+        <span class="logo-text">clarivo<span class="logo-dot">.</span></span>
+    </a>
+
+    <div class="topbar-right">
+        <span class="reading-status">Your learning space</span>
+    </div>
+    </header>
+
+    <div class="app-layout">
+
+        <!-- LESSON SIDEBAR -->
+        <aside class="sidebar">
+            <div class="sidebar-heading">
+                <p>YOUR COURSE</p>
+                <h2>Introduction to Web Development</h2>
+            </div>
+
+            <nav class="lesson-navigation" aria-label="Course lessons">
+                <p class="nav-label">COURSE CONTENT</p>
+
+                <button class="lesson-link active" data-lesson="0">
+                    <span>01</span> Understanding the Web
+                </button>
+
+                <button class="lesson-link" data-lesson="1">
+                    <span>02</span> Introduction to HTML
+                </button>
+
+                <button class="lesson-link" data-lesson="2">
+                    <span>03</span> Understanding CSS
+                </button>
+
+                <button class="lesson-link" data-lesson="3">
+                    <span>04</span> JavaScript Fundamentals
+                </button>
+            </nav>
+
+            <div class="sidebar-progress">
+                <p>YOUR PROGRESS</p>
+                <strong id="progress-text">0 of 4 lessons completed</strong>
+                <div class="progress-track">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN READING AREA -->
+        <main class="reading-area">
+
+            <div class="reading-toolbar">
+                <span class="course-label">LEARNING MATERIAL</span>
+
+                <div class="reading-controls">
+                    <button id="decrease-font" aria-label="Decrease font size">A−</button>
+                    <button id="increase-font" aria-label="Increase font size">A+</button>
+                    <span id="font-size-value">16px</span>
+                    <button id="theme-toggle" aria-label="Toggle reading theme">
+                        Dark mode
+                    </button>
+                </div>
+            </div>
+
+            <article class="lesson-content" id="lesson-content">
+                <p class="lesson-number">LESSON 01</p>
+
+                <h1 id="lesson-title">Understanding the Web</h1>
+
+                <p class="lesson-intro" id="lesson-intro">
+                    Learn how websites work and how the internet connects people
+                    to information around the world.
+                </p>
+
+                <div class="lesson-divider"></div>
+
+                <div class="lesson-body" id="lesson-body">
+                    <h2>What is the World Wide Web?</h2>
+
+                    <p>
+                        The World Wide Web is a collection of interconnected
+                        pages and resources that people can access through
+                        the internet using a web browser.
+                    </p>
+
+                    <p>
+                        When you visit a website, your browser requests
+                        information from a web server and displays the
+                        content it receives.
+                    </p>
+
+                    <h2>How does it work?</h2>
+
+                    <p>
+                        Websites are commonly built using three core
+                        technologies: HTML, CSS and JavaScript.
+                    </p>
+
+                    <ul>
+                        <li>HTML provides the structure of a webpage.</li>
+                        <li>CSS controls its appearance and layout.</li>
+                        <li>JavaScript adds interaction and functionality.</li>
+                    </ul>
+
+                    <h2>Why is this important?</h2>
+
+                    <p>
+                        Understanding these technologies provides the
+                        foundation for building websites and interactive
+                        applications.
+                    </p>
+                </div>
+
+                <section class="reading-assistant" aria-labelledby="assistant-title">
+
+    <div class="assistant-heading">
+        <span>CLARIVO READING SUPPORT</span>
+        <h2 id="assistant-title">Need a simpler explanation?</h2>
+        <p>Let's break this lesson down into something easier to understand.</p>
+    </div>
+
+    <button id="simplify-button">
+        Explain this lesson simply
+    </button>
+
+    <div id="assistant-result" aria-live="polite" hidden>
+        <h3>Simple explanation</h3>
+        <p id="simple-explanation"></p>
+
+        <h3>Learning hint</h3>
+        <p id="learning-hint"></p>
+    </div>
+
+      <div class="lesson-actions">
+                    <button id="complete-lesson" class="complete-button">
+                        Mark lesson as complete
+                    </button>
+                </div>
+
+</section>
+
+            </article>
+
+        </main>
+
+        <!-- GLOSSARY PANEL -->
+        <aside class="glossary-panel">
+            <p class="panel-label">LEARNING SUPPORT</p>
+            <h2>Glossary</h2>
+
+            <p class="glossary-intro">
+                Useful terms to help you understand this lesson.
+            </p>
+
+            <div id="glossary-list">
+                <div class="glossary-item">
+                    <h3>Internet</h3>
+                    <p>A global network connecting computers and devices.</p>
+                </div>
+
+                <div class="glossary-item">
+                    <h3>Browser</h3>
+                    <p>An application used to access and view websites.</p>
+                </div>
+
+                <div class="glossary-item">
+                    <h3>Web Server</h3>
+                    <p>A computer that stores and delivers website content.</p>
+                </div>
+            </div>
+        </aside>
+
+    </div>
+
+</body>
+</html>
