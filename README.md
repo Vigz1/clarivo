@@ -73,7 +73,7 @@ clarivo/
 │   └── style.css
 ├── js/
 │   └── script.js
-├── images/
+├── Screenshots/
 ├── index.html
 └── README.md
 ```
