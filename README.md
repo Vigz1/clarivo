@@ -131,6 +131,10 @@ I tested the main application features, including lesson navigation, reading the
 
 The project helped me strengthen my understanding of frontend development, debugging, responsive design, browser storage and accessibility-focused interface design.
 
+## Demo Video
+
+[Watch the Clarivo Project Demonstration](https://drive.google.com/file/d/12JD8jzfuKwlbx3AiWPN5yEY4qltxyIKC/view?usp=sharing)
+
 ## Design Resources
 
 Colour palette: [View Colour Palette](https://coolors.co/17243a-24344f-7866d8-efedfc-f7f8fc-ffffff-263247-8490a3-27866a)
