@@ -139,7 +139,7 @@ The project helped me strengthen my understanding of frontend development, debug
 
 Colour palette: [View Colour Palette](https://coolors.co/17243a-24344f-7866d8-efedfc-f7f8fc-ffffff-263247-8490a3-27866a)
 
-![Clarivo Colour Palette](images/clarivo-colour-palette.png)
+![Clarivo Colour Palette](Screenshots/clarivo-colour-palette.png)
 
 
 Presentation: [View Project Presentation](Presentation/Clarivo_Capstone_Presentation.pdf)
